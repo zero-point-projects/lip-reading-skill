@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+lipread_out/
+*.pth
+*.part
+.venv/
